@@ -1,9 +1,11 @@
 <?php
-// ejemplo_v2.php
-// Versión 2: simple y sin complicaciones
+// ejemplo_v3.php
+// Versión 3: saludo personalizado (modo consola)
 
-echo "¡Hola de nuevo!\n";
-echo "Fecha: " . date("d/m/Y") . "\n";
-echo "Hora: " . date("H:i:s") . "\n";
-echo "Esto es la versión 2, pero sencilla :v";
+echo "¿Cómo te llamas? ";
+$nombre = trim(fgets(STDIN));
+
+echo "\n¡Hola, " . ucfirst($nombre) . "!\n";
+echo "Hoy es: " . date("d/m/Y") . "\n";
+echo "Gracias por probar la versión 3 :v\n";
 ?>
