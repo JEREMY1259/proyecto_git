@@ -1,11 +1,12 @@
 <?php
-// ejemplo_v3.php
-// Versión 3: saludo personalizado (modo consola)
+// archivo: suma_segura.php
 
-echo "¿Cómo te llamas? ";
-$nombre = trim(fgets(STDIN));
+$a = $_GET['a'] ?? 0;
+$b = $_GET['b'] ?? 0;
 
-echo "\n¡Hola, " . ucfirst($nombre) . "!\n";
-echo "Hoy es: " . date("d/m/Y") . "\n";
-echo "Gracias por probar la versión 3 :v\n";
+if (is_numeric($a) && is_numeric($b)) {
+    echo "Resultado: " . ($a + $b);
+} else {
+    echo "Error: ambos valores deben ser números.";
+}
 ?>
